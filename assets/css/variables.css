@@ -1,0 +1,148 @@
+/* CSS Custom Properties - Design Tokens for CamperCenter */
+
+:root {
+
+  /* =====================
+     BRAND COLORS
+  ===================== */
+
+  /* Primary */
+  --color-primary:           /* PLACEHOLDER: main brand color (e.g. forest green) */;
+  --color-primary-light:     /* PLACEHOLDER: lighter tint of primary */;
+  --color-primary-dark:      /* PLACEHOLDER: darker shade of primary */;
+
+  /* Secondary */
+  --color-secondary:         /* PLACEHOLDER: accent/complementary color (e.g. warm amber) */;
+  --color-secondary-light:   /* PLACEHOLDER: lighter tint of secondary */;
+  --color-secondary-dark:    /* PLACEHOLDER: darker shade of secondary */;
+
+  /* Neutrals */
+  --color-neutral-100:       /* PLACEHOLDER: near-white */;
+  --color-neutral-200:       /* PLACEHOLDER: light gray */;
+  --color-neutral-400:       /* PLACEHOLDER: mid gray */;
+  --color-neutral-600:       /* PLACEHOLDER: dark gray */;
+  --color-neutral-900:       /* PLACEHOLDER: near-black */;
+
+  /* Semantic */
+  --color-background:        /* PLACEHOLDER: page background */;
+  --color-surface:           /* PLACEHOLDER: card/panel background */;
+  --color-text:              /* PLACEHOLDER: body text color */;
+  --color-text-muted:        /* PLACEHOLDER: secondary/muted text color */;
+  --color-border:            /* PLACEHOLDER: default border color */;
+  --color-link:              /* PLACEHOLDER: hyperlink color */;
+  --color-link-hover:        /* PLACEHOLDER: hyperlink hover color */;
+
+  /* Feedback */
+  --color-success:           /* PLACEHOLDER: success state (e.g. green) */;
+  --color-warning:           /* PLACEHOLDER: warning state (e.g. orange) */;
+  --color-error:             /* PLACEHOLDER: error state (e.g. red) */;
+
+
+  /* =====================
+     TYPOGRAPHY SCALE
+  ===================== */
+
+  /* Font Families */
+  --font-family-sans:        /* PLACEHOLDER: primary sans-serif stack */;
+  --font-family-serif:       /* PLACEHOLDER: accent serif stack */;
+  --font-family-mono:        /* PLACEHOLDER: monospace stack */;
+
+  /* Font Sizes (fluid / modular scale) */
+  --font-size-xs:            /* PLACEHOLDER: extra small (e.g. 0.75rem) */;
+  --font-size-sm:            /* PLACEHOLDER: small (e.g. 0.875rem) */;
+  --font-size-base:          /* PLACEHOLDER: base body size (e.g. 1rem) */;
+  --font-size-md:            /* PLACEHOLDER: medium (e.g. 1.125rem) */;
+  --font-size-lg:            /* PLACEHOLDER: large (e.g. 1.25rem) */;
+  --font-size-xl:            /* PLACEHOLDER: extra large (e.g. 1.5rem) */;
+  --font-size-2xl:           /* PLACEHOLDER: 2x large (e.g. 1.875rem) */;
+  --font-size-3xl:           /* PLACEHOLDER: 3x large (e.g. 2.25rem) */;
+  --font-size-4xl:           /* PLACEHOLDER: 4x large (e.g. 3rem) */;
+  --font-size-5xl:           /* PLACEHOLDER: 5x large (e.g. 4rem) */;
+
+  /* Font Weights */
+  --font-weight-regular:     /* PLACEHOLDER: normal weight (e.g. 400) */;
+  --font-weight-medium:      /* PLACEHOLDER: medium weight (e.g. 500) */;
+  --font-weight-semibold:    /* PLACEHOLDER: semibold weight (e.g. 600) */;
+  --font-weight-bold:        /* PLACEHOLDER: bold weight (e.g. 700) */;
+
+  /* Line Heights */
+  --line-height-tight:       /* PLACEHOLDER: tight (e.g. 1.1) */;
+  --line-height-snug:        /* PLACEHOLDER: snug (e.g. 1.3) */;
+  --line-height-normal:      /* PLACEHOLDER: normal body (e.g. 1.6) */;
+  --line-height-relaxed:     /* PLACEHOLDER: relaxed (e.g. 1.8) */;
+
+  /* Letter Spacing */
+  --letter-spacing-tight:    /* PLACEHOLDER: tight tracking (e.g. -0.02em) */;
+  --letter-spacing-normal:   /* PLACEHOLDER: normal tracking (e.g. 0) */;
+  --letter-spacing-wide:     /* PLACEHOLDER: wide tracking (e.g. 0.05em) */;
+  --letter-spacing-wider:    /* PLACEHOLDER: wider tracking (e.g. 0.1em) */;
+
+
+  /* =====================
+     SPACING SCALE
+  ===================== */
+
+  --space-1:                 /* PLACEHOLDER: 4px equivalent */;
+  --space-2:                 /* PLACEHOLDER: 8px equivalent */;
+  --space-3:                 /* PLACEHOLDER: 12px equivalent */;
+  --space-4:                 /* PLACEHOLDER: 16px equivalent */;
+  --space-5:                 /* PLACEHOLDER: 20px equivalent */;
+  --space-6:                 /* PLACEHOLDER: 24px equivalent */;
+  --space-8:                 /* PLACEHOLDER: 32px equivalent */;
+  --space-10:                /* PLACEHOLDER: 40px equivalent */;
+  --space-12:                /* PLACEHOLDER: 48px equivalent */;
+  --space-16:                /* PLACEHOLDER: 64px equivalent */;
+  --space-20:                /* PLACEHOLDER: 80px equivalent */;
+  --space-24:                /* PLACEHOLDER: 96px equivalent */;
+  --space-32:                /* PLACEHOLDER: 128px equivalent */;
+
+  /* Layout */
+  --container-max-width:     /* PLACEHOLDER: maximum content width (e.g. 1280px) */;
+  --container-padding:       /* PLACEHOLDER: horizontal page padding (e.g. 1.5rem) */;
+
+
+  /* =====================
+     BREAKPOINTS
+     (for reference in JS / container queries;
+      use media queries in CSS directly)
+  ===================== */
+
+  --breakpoint-xs:           /* PLACEHOLDER: extra small (e.g. 375px) */;
+  --breakpoint-sm:           /* PLACEHOLDER: small / mobile landscape (e.g. 576px) */;
+  --breakpoint-md:           /* PLACEHOLDER: medium / tablet (e.g. 768px) */;
+  --breakpoint-lg:           /* PLACEHOLDER: large / small desktop (e.g. 1024px) */;
+  --breakpoint-xl:           /* PLACEHOLDER: extra large / desktop (e.g. 1280px) */;
+  --breakpoint-2xl:          /* PLACEHOLDER: wide desktop (e.g. 1536px) */;
+
+
+  /* =====================
+     MISC / UI TOKENS
+  ===================== */
+
+  /* Border Radius */
+  --radius-sm:               /* PLACEHOLDER: small radius (e.g. 4px) */;
+  --radius-md:               /* PLACEHOLDER: medium radius (e.g. 8px) */;
+  --radius-lg:               /* PLACEHOLDER: large radius (e.g. 16px) */;
+  --radius-full:             /* PLACEHOLDER: pill / circle (e.g. 9999px) */;
+
+  /* Shadows */
+  --shadow-sm:               /* PLACEHOLDER: subtle shadow */;
+  --shadow-md:               /* PLACEHOLDER: medium shadow */;
+  --shadow-lg:               /* PLACEHOLDER: large / elevated shadow */;
+
+  /* Transitions */
+  --transition-fast:         /* PLACEHOLDER: fast transition (e.g. 150ms ease) */;
+  --transition-base:         /* PLACEHOLDER: base transition (e.g. 250ms ease) */;
+  --transition-slow:         /* PLACEHOLDER: slow transition (e.g. 400ms ease) */;
+
+  /* Z-index scale */
+  --z-below:                 /* PLACEHOLDER: below default (e.g. -1) */;
+  --z-base:                  /* PLACEHOLDER: default stacking (e.g. 0) */;
+  --z-raised:                /* PLACEHOLDER: slightly above (e.g. 10) */;
+  --z-dropdown:              /* PLACEHOLDER: dropdowns / menus (e.g. 100) */;
+  --z-sticky:                /* PLACEHOLDER: sticky elements (e.g. 200) */;
+  --z-overlay:               /* PLACEHOLDER: overlays / backdrops (e.g. 300) */;
+  --z-modal:                 /* PLACEHOLDER: modals (e.g. 400) */;
+  --z-toast:                 /* PLACEHOLDER: notifications (e.g. 500) */;
+
+}
